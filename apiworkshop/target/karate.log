@@ -1,0 +1,754 @@
+17:02:14.675 [main] INFO  com.intuit.karate.Runner - using system property 'karate.options': c:\Users\javier.h.hernandez\Documents\KarateTraining\karateTestingAPI\apiworkshop\src\test\java\workshop\pets\tests\petsE2E.feature
+17:02:15.504 [main] DEBUG com.intuit.karate.Suite - [config] classpath:karate-config.js
+17:02:17.019 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:02:17.170 [main] INFO  com.intuit.karate - [print] {
+  "id": 19570,
+  "category": {
+    "id": "13",
+    "name": "ageGroup"
+  },
+  "name": "Michi",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": "2",
+      "name": "ownerId"
+    }
+  ],
+  "status": "available"
+}
+ 
+17:02:17.418 [main] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 203
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":19570,"category":{"id":"13","name":"ageGroup"},"name":"Michi","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"2","name":"ownerId"}],"status":"available"}
+
+17:02:17.960 [main] DEBUG com.intuit.karate - response time in milliseconds: 538
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:17 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":19570,"category":{"id":13,"name":"ageGroup"},"name":"Michi","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":2,"name":"ownerId"}],"status":"available"}
+
+17:02:17.964 [main] INFO  com.intuit.karate - [print] {
+  "id": 19570,
+  "category": {
+    "id": 13,
+    "name": "ageGroup"
+  },
+  "name": "Michi",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 2,
+      "name": "ownerId"
+    }
+  ],
+  "status": "available"
+}
+ 
+17:02:17.969 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'petCreated' with new value: true
+17:02:17.971 [main] INFO  com.intuit.karate - [print] DEBUG - petCreated after POST: true 
+17:02:17.988 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/19570
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:18.191 [main] DEBUG com.intuit.karate - response time in milliseconds: 202
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:18 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":19570,"category":{"id":13,"name":"ageGroup"},"name":"Michi","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":2,"name":"ownerId"}],"status":"available"}
+
+17:02:18.196 [main] INFO  com.intuit.karate - [print] {
+  "id": 19570,
+  "category": {
+    "id": 13,
+    "name": "ageGroup"
+  },
+  "name": "Michi",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 2,
+      "name": "ownerId"
+    }
+  ],
+  "status": "available"
+}
+ 
+17:02:18.213 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 202
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":19570,"category":{"id":"14","name":"ageGroup"},"name":"luna","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"3","name":"ownerId"}],"status":"available"}
+
+17:02:18.433 [main] DEBUG com.intuit.karate - response time in milliseconds: 218
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:18 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":19570,"category":{"id":14,"name":"ageGroup"},"name":"luna","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":3,"name":"ownerId"}],"status":"available"}
+
+17:02:18.434 [main] INFO  com.intuit.karate - [print] {
+  "id": 19570,
+  "category": {
+    "id": 14,
+    "name": "ageGroup"
+  },
+  "name": "luna",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 3,
+      "name": "ownerId"
+    }
+  ],
+  "status": "available"
+}
+ 
+17:02:18.443 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/19570
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:18.745 [main] DEBUG com.intuit.karate - response time in milliseconds: 301
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:18 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":19570,"category":{"id":14,"name":"ageGroup"},"name":"luna","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":3,"name":"ownerId"}],"status":"available"}
+
+17:02:18.747 [main] INFO  com.intuit.karate - [print] {
+  "id": 19570,
+  "category": {
+    "id": 14,
+    "name": "ageGroup"
+  },
+  "name": "luna",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 3,
+      "name": "ownerId"
+    }
+  ],
+  "status": "available"
+}
+ 
+17:02:18.782 [main] INFO  com.intuit.karate - Pet is available 
+17:02:18.790 [main] INFO  com.intuit.karate - Deleting pet with ID: 19570 
+17:02:18.803 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://petstore.swagger.io/v2/pet/19570
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:19.028 [main] DEBUG com.intuit.karate - response time in milliseconds: 223
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:19 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"19570"}
+
+17:02:19.029 [main] INFO  com.intuit.karate - [print] {
+  "code": 200,
+  "type": "unknown",
+  "message": "19570"
+}
+ 
+17:02:19.030 [main] INFO  com.intuit.karate - Delete response: {
+  "petId": 19570,
+  "responseHeaders": {
+    "Date": [
+      "Mon, 30 Nov 2026 23:02:19 GMT"
+    ],
+    "Content-Type": [
+      "application/json"
+    ],
+    "Transfer-Encoding": [
+      "chunked"
+    ],
+    "Connection": [
+      "keep-alive"
+    ],
+    "Access-Control-Allow-Origin": [
+      "*"
+    ],
+    "Access-Control-Allow-Methods": [
+      "GET, POST, DELETE, PUT"
+    ],
+    "Access-Control-Allow-Headers": [
+      "Content-Type, api_key, Authorization"
+    ],
+    "Server": [
+      "Jetty(9.2.9.v20150224)"
+    ],
+    "Set-Cookie": [
+    ]
+  },
+  "responseStatus": 200,
+  "responseTime": 223,
+  "response": {
+    "code": 200,
+    "type": "unknown",
+    "message": "19570"
+  },
+  "url": "https://petstore.swagger.io/v2/pet"
+}
+ 
+17:02:19.030 [main] INFO  com.intuit.karate - Pet deleted successfully 
+17:02:19.042 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:02:19.059 [main] INFO  com.intuit.karate - [print] {
+  "id": 25906,
+  "category": {
+    "id": "15",
+    "name": "ageGroup"
+  },
+  "name": "Firulais",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": "4",
+      "name": "ownerId"
+    }
+  ],
+  "status": "pending"
+}
+ 
+17:02:19.062 [main] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 204
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":25906,"category":{"id":"15","name":"ageGroup"},"name":"Firulais","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"4","name":"ownerId"}],"status":"pending"}
+
+17:02:19.403 [main] DEBUG com.intuit.karate - response time in milliseconds: 340
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:19 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":25906,"category":{"id":15,"name":"ageGroup"},"name":"Firulais","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":4,"name":"ownerId"}],"status":"pending"}
+
+17:02:19.404 [main] INFO  com.intuit.karate - [print] {
+  "id": 25906,
+  "category": {
+    "id": 15,
+    "name": "ageGroup"
+  },
+  "name": "Firulais",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 4,
+      "name": "ownerId"
+    }
+  ],
+  "status": "pending"
+}
+ 
+17:02:19.405 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'petCreated' with new value: true
+17:02:19.405 [main] INFO  com.intuit.karate - [print] DEBUG - petCreated after POST: true 
+17:02:19.414 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/25906
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:19.742 [main] DEBUG com.intuit.karate - response time in milliseconds: 328
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:19 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":25906,"category":{"id":15,"name":"ageGroup"},"name":"Firulais","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":4,"name":"ownerId"}],"status":"pending"}
+
+17:02:19.744 [main] INFO  com.intuit.karate - [print] {
+  "id": 25906,
+  "category": {
+    "id": 15,
+    "name": "ageGroup"
+  },
+  "name": "Firulais",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 4,
+      "name": "ownerId"
+    }
+  ],
+  "status": "pending"
+}
+ 
+17:02:19.752 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 201
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":25906,"category":{"id":"16","name":"ageGroup"},"name":"rocky","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"5","name":"ownerId"}],"status":"pending"}
+
+17:02:19.966 [main] DEBUG com.intuit.karate - response time in milliseconds: 213
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:19 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":25906,"category":{"id":16,"name":"ageGroup"},"name":"rocky","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":5,"name":"ownerId"}],"status":"pending"}
+
+17:02:19.968 [main] INFO  com.intuit.karate - [print] {
+  "id": 25906,
+  "category": {
+    "id": 16,
+    "name": "ageGroup"
+  },
+  "name": "rocky",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 5,
+      "name": "ownerId"
+    }
+  ],
+  "status": "pending"
+}
+ 
+17:02:19.976 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/25906
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:20.184 [main] DEBUG com.intuit.karate - response time in milliseconds: 208
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:20 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":25906,"category":{"id":16,"name":"ageGroup"},"name":"rocky","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":5,"name":"ownerId"}],"status":"pending"}
+
+17:02:20.187 [main] INFO  com.intuit.karate - [print] {
+  "id": 25906,
+  "category": {
+    "id": 16,
+    "name": "ageGroup"
+  },
+  "name": "rocky",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 5,
+      "name": "ownerId"
+    }
+  ],
+  "status": "pending"
+}
+ 
+17:02:20.189 [main] INFO  com.intuit.karate - Deleting pet with ID: 25906 
+17:02:20.195 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://petstore.swagger.io/v2/pet/25906
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:20.394 [main] DEBUG com.intuit.karate - response time in milliseconds: 199
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:20 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"25906"}
+
+17:02:20.396 [main] INFO  com.intuit.karate - [print] {
+  "code": 200,
+  "type": "unknown",
+  "message": "25906"
+}
+ 
+17:02:20.396 [main] INFO  com.intuit.karate - Delete response: {
+  "petId": 25906,
+  "responseHeaders": {
+    "Date": [
+      "Mon, 30 Nov 2026 23:02:20 GMT"
+    ],
+    "Content-Type": [
+      "application/json"
+    ],
+    "Transfer-Encoding": [
+      "chunked"
+    ],
+    "Connection": [
+      "keep-alive"
+    ],
+    "Access-Control-Allow-Origin": [
+      "*"
+    ],
+    "Access-Control-Allow-Methods": [
+      "GET, POST, DELETE, PUT"
+    ],
+    "Access-Control-Allow-Headers": [
+      "Content-Type, api_key, Authorization"
+    ],
+    "Server": [
+      "Jetty(9.2.9.v20150224)"
+    ],
+    "Set-Cookie": [
+    ]
+  },
+  "responseStatus": 200,
+  "responseTime": 199,
+  "response": {
+    "code": 200,
+    "type": "unknown",
+    "message": "25906"
+  },
+  "url": "https://petstore.swagger.io/v2/pet"
+}
+ 
+17:02:20.396 [main] INFO  com.intuit.karate - Pet deleted successfully 
+17:02:20.402 [main] INFO  com.intuit.karate - karate.env system property was: null 
+17:02:20.413 [main] INFO  com.intuit.karate - [print] {
+  "id": 20473,
+  "category": {
+    "id": "17",
+    "name": "ageGroup"
+  },
+  "name": "Pelusa",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": "6",
+      "name": "ownerId"
+    }
+  ],
+  "status": "sold"
+}
+ 
+17:02:20.414 [main] DEBUG com.intuit.karate - request:
+1 > POST https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 199
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":20473,"category":{"id":"17","name":"ageGroup"},"name":"Pelusa","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"6","name":"ownerId"}],"status":"sold"}
+
+17:02:20.630 [main] DEBUG com.intuit.karate - response time in milliseconds: 214
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:20 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":20473,"category":{"id":17,"name":"ageGroup"},"name":"Pelusa","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":6,"name":"ownerId"}],"status":"sold"}
+
+17:02:20.630 [main] INFO  com.intuit.karate - [print] {
+  "id": 20473,
+  "category": {
+    "id": 17,
+    "name": "ageGroup"
+  },
+  "name": "Pelusa",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 6,
+      "name": "ownerId"
+    }
+  ],
+  "status": "sold"
+}
+ 
+17:02:20.631 [main] DEBUG c.intuit.karate.core.ScenarioEngine - over-writing existing variable 'petCreated' with new value: true
+17:02:20.631 [main] INFO  com.intuit.karate - [print] DEBUG - petCreated after POST: true 
+17:02:20.640 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/20473
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:20.842 [main] DEBUG com.intuit.karate - response time in milliseconds: 202
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:20 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":20473,"category":{"id":17,"name":"ageGroup"},"name":"Pelusa","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":6,"name":"ownerId"}],"status":"sold"}
+
+17:02:20.843 [main] INFO  com.intuit.karate - [print] {
+  "id": 20473,
+  "category": {
+    "id": 17,
+    "name": "ageGroup"
+  },
+  "name": "Pelusa",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 6,
+      "name": "ownerId"
+    }
+  ],
+  "status": "sold"
+}
+ 
+17:02:20.858 [main] DEBUG com.intuit.karate - request:
+1 > PUT https://petstore.swagger.io/v2/pet
+1 > Content-Type: application/json; charset=UTF-8
+1 > Content-Length: 198
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+{"id":20473,"category":{"id":"18","name":"ageGroup"},"name":"simba","photoUrls":["https:\/\/images.unsplash.com\/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":"7","name":"ownerId"}],"status":"sold"}
+
+17:02:21.074 [main] DEBUG com.intuit.karate - response time in milliseconds: 215
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:21 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":20473,"category":{"id":18,"name":"ageGroup"},"name":"simba","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":7,"name":"ownerId"}],"status":"sold"}
+
+17:02:21.075 [main] INFO  com.intuit.karate - [print] {
+  "id": 20473,
+  "category": {
+    "id": 18,
+    "name": "ageGroup"
+  },
+  "name": "simba",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 7,
+      "name": "ownerId"
+    }
+  ],
+  "status": "sold"
+}
+ 
+17:02:21.084 [main] DEBUG com.intuit.karate - request:
+1 > GET https://petstore.swagger.io/v2/pet/20473
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:21.296 [main] DEBUG com.intuit.karate - response time in milliseconds: 212
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:21 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"id":20473,"category":{"id":18,"name":"ageGroup"},"name":"simba","photoUrls":["https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"],"tags":[{"id":7,"name":"ownerId"}],"status":"sold"}
+
+17:02:21.297 [main] INFO  com.intuit.karate - [print] {
+  "id": 20473,
+  "category": {
+    "id": 18,
+    "name": "ageGroup"
+  },
+  "name": "simba",
+  "photoUrls": [
+    "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+  ],
+  "tags": [
+    {
+      "id": 7,
+      "name": "ownerId"
+    }
+  ],
+  "status": "sold"
+}
+ 
+17:02:21.301 [main] INFO  com.intuit.karate - Pet was sold 
+17:02:21.302 [main] INFO  com.intuit.karate - Deleting pet with ID: 20473 
+17:02:21.307 [main] DEBUG com.intuit.karate - request:
+1 > DELETE https://petstore.swagger.io/v2/pet/20473
+1 > Host: petstore.swagger.io
+1 > Connection: Keep-Alive
+1 > User-Agent: Apache-HttpClient/4.5.14 (Java/25.0.4)
+1 > Accept-Encoding: gzip,deflate
+
+
+17:02:21.518 [main] DEBUG com.intuit.karate - response time in milliseconds: 210
+1 < 200
+1 < Date: Mon, 30 Nov 2026 23:02:21 GMT
+1 < Content-Type: application/json
+1 < Transfer-Encoding: chunked
+1 < Connection: keep-alive
+1 < Access-Control-Allow-Origin: *
+1 < Access-Control-Allow-Methods: GET, POST, DELETE, PUT
+1 < Access-Control-Allow-Headers: Content-Type, api_key, Authorization
+1 < Server: Jetty(9.2.9.v20150224)
+{"code":200,"type":"unknown","message":"20473"}
+
+17:02:21.519 [main] INFO  com.intuit.karate - [print] {
+  "code": 200,
+  "type": "unknown",
+  "message": "20473"
+}
+ 
+17:02:21.519 [main] INFO  com.intuit.karate - Delete response: {
+  "petId": 20473,
+  "responseHeaders": {
+    "Date": [
+      "Mon, 30 Nov 2026 23:02:21 GMT"
+    ],
+    "Content-Type": [
+      "application/json"
+    ],
+    "Transfer-Encoding": [
+      "chunked"
+    ],
+    "Connection": [
+      "keep-alive"
+    ],
+    "Access-Control-Allow-Origin": [
+      "*"
+    ],
+    "Access-Control-Allow-Methods": [
+      "GET, POST, DELETE, PUT"
+    ],
+    "Access-Control-Allow-Headers": [
+      "Content-Type, api_key, Authorization"
+    ],
+    "Server": [
+      "Jetty(9.2.9.v20150224)"
+    ],
+    "Set-Cookie": [
+    ]
+  },
+  "responseStatus": 200,
+  "responseTime": 210,
+  "response": {
+    "code": 200,
+    "type": "unknown",
+    "message": "20473"
+  },
+  "url": "https://petstore.swagger.io/v2/pet"
+}
+ 
+17:02:21.521 [main] INFO  com.intuit.karate - Pet deleted successfully 

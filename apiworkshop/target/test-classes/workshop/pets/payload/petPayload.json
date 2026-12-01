@@ -1,0 +1,18 @@
+{
+      "id": "#(petId)",
+      "category": {
+        "id": "#(ageGroupId)",
+        "name": "ageGroup"
+      },
+      "name": "Michi",
+      "photoUrls": [
+        "https://images.unsplash.com/photo-1561948955-570b1f0c3e4d"
+      ],
+      "tags": [
+        {
+          "id": "#(ownerId)",
+          "name": "ownerId"
+        }
+      ],
+      "status": "available"
+}
